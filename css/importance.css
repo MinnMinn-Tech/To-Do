@@ -1,0 +1,12 @@
+.importance-高 { color: red; font-weight: bold; }
+.importance-中 { color: orange; }
+.importance-低 { color: green; }
+.task-card {
+    background: #fff;
+    border-left: 10px solid #333;
+    margin-bottom: 15px;
+    padding: 15px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: relative;
+}

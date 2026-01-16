@@ -1,0 +1,43 @@
+body {
+    background-image:url('../images/akaza-fireworks-5120x2880-24820.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.success-card {
+    background-color: rgba(255, 255, 255, 0.95);
+    border: 5px solid #00796b;
+    border-radius: 10px;
+    padding: 40px;
+    width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+h1 {
+    color: #00796b;
+    border-bottom: 2px solid #00796b;
+    padding-bottom: 10px;
+}
+
+.foo-success {
+    display: inline-block;
+    background: #00796b;
+    color: white;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.foo-success:hover {
+    background: #004d40;
+}
